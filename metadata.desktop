@@ -1,0 +1,12 @@
+[SddmGreeterTheme]
+Name=Mono Gargantua SDDM
+Description=A monochromatic black & white theme for SDDM featuring Gargantua
+Author=Lixomensch
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.0
+Website=https://github.com/Lixomensch/mono-gargantua-sddm
+Screenshot=preview.png
+MainScript=Main.qml
+ConfigFile=theme.conf
+Theme-Id=mono-gargantua-sddm
