@@ -49,14 +49,14 @@ Current=mono-gargantua-sddm
 (blur, form position, etc).
 ## Credits
 
-- Based on [Tokyo Night SDDM](https://github.com/siddrs/tokyo-night-sddm)
-  by [siddrs](https://github.com/siddrs).
-- Tokyo Night SDDM is based on
-  [Sugar Dark for SDDM](https://github.com/MarianArlt/sddm-sugar-dark)
-  by [MarianArlt](https://github.com/MarianArlt).
+This theme is a modified version of [Tokyo Night SDDM](https://github.com/siddrs/tokyo-night-sddm) by [siddrs](https://github.com/siddrs), which is based on [Sugar Dark for SDDM](https://github.com/MarianArlt/sddm-sugar-dark) by [Marian Arlt](https://github.com/MarianArlt).
+
+- **Original SDDM Sugar Candy**: [Marian Arlt](https://github.com/MarianArlt)
+- **Tokyo Night SDDM**: [siddrs](https://github.com/siddrs)
+- **Modifications and customization**: [Lixomensch](https://github.com/Lixomensch)
 
 Copyright notice: The wallpaper included in this project is from Interstellar and is used as a visual asset. If you are the copyright holder and would like it removed, please contact me and I will remove it.
 
 ## License
 
-[GNU Lesser General Public License v3.0](LICENSE)
+[GNU General Public License v3.0](COPYING)
