@@ -1,18 +1,27 @@
 # Maintainer: Lixomensch <https://github.com/Lixomensch>
 
-pkgname=sddm-theme-mono-gargantua
-pkgver=1.0
+pkgname=sddm-theme-mono-gargantua-git
+pkgver=0.0.0
 pkgrel=1
 pkgdesc="A monochromatic black & white theme for SDDM featuring Gargantua"
 arch=('any')
 url="https://github.com/Lixomensch/mono-gargantua-sddm"
 license=('GPL-3.0-or-later')
 depends=('sddm' 'qt6-declarative' 'qt6-svg')
-source=("$pkgname-$pkgver::git+${url}.git")
+optdepends=('qt6-virtualkeyboard: virtual keyboard support'
+            'ttf-jetbrains-mono-nerd: font used by the theme')
+provides=('sddm-theme-mono-gargantua')
+conflicts=('sddm-theme-mono-gargantua')
+source=("$pkgname::git+${url}.git")
 sha256sums=('SKIP')
 
+pkgver() {
+    cd "$srcdir/$pkgname"
+    printf "r%s.%s" "$(git rev-list --count HEAD)" "$(git rev-parse --short HEAD)"
+}
+
 package() {
-    cd "$srcdir/$pkgname-$pkgver"
+    cd "$srcdir/$pkgname"
 
     local _themedir="$pkgdir/usr/share/sddm/themes/mono-gargantua-sddm"
 

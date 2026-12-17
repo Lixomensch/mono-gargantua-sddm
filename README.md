@@ -6,7 +6,7 @@ A monochromatic B&W theme for the <a href="https://github.com/sddm/sddm">SDDM Lo
 
 <h2 align=center>Preview</h2>
 <center>
-<img src="./Previews/1.png" alt="preview-1">
+<img src="./preview.png" alt="preview-1">
 </center>
 
 ## Install
@@ -14,15 +14,24 @@ A monochromatic B&W theme for the <a href="https://github.com/sddm/sddm">SDDM Lo
 > _Assumes that you've installed and configured SDDM correctly_ (if not [read more](https://wiki.archlinux.org/title/SDDM))
 
 >  Please make sure you have the following dependencies installed:
->  `qt6-declarative`, `qt6-svg` (Qt6 is now required)
+>  `qt6-declarative`, `qt6-svg` (Qt6 is now required).
+>  Optional: `qt6-virtualkeyboard` (enables the on-screen keyboard button) and
+>  `ttf-jetbrains-mono-nerd` (the font configured in `theme.conf`; without it
+>  the greeter falls back to another font).
 
 1. Open terminal, and clone the repository with:
 
    ```sh
-   git clone <your-repo-url> ~/mono-gargantua-sddm
+   git clone https://github.com/Lixomensch/mono-gargantua-sddm.git ~/mono-gargantua-sddm
    ```
 
-2. Them move it as follows:
+   Or build the Arch package instead:
+
+   ```sh
+   cd ~/mono-gargantua-sddm && makepkg -si
+   ```
+
+2. Then move it as follows:
 
    ```sh
    sudo mv ~/mono-gargantua-sddm /usr/share/sddm/themes/
